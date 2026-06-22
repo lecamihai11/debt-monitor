@@ -1,0 +1,169 @@
+ * Serving Flask app 'app'
+ * Debug mode: off
+WARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://192.168.0.110:5000
+Press CTRL+C to quit
+127.0.0.1 - - [20/Jun/2026 13:49:06] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:49:07] "GET /static/js/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:49:07] "GET /static/css/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:49:07] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:49:07] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [20/Jun/2026 13:49:07] "GET /static/js/app.js HTTP/1.1" 304 -
+127.0.0.1 - - [20/Jun/2026 13:49:07] "GET /api/debts?display_currency=EUR HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:49:07] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [20/Jun/2026 13:49:20] "GET /api/summary?display_currency=EUR HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:49:46] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:50:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:50:21] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [20/Jun/2026 13:50:21] "GET /static/js/app.js HTTP/1.1" 304 -
+127.0.0.1 - - [20/Jun/2026 13:50:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:50:21] "GET /static/js/app.js HTTP/1.1" 304 -
+127.0.0.1 - - [20/Jun/2026 13:50:21] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [20/Jun/2026 13:50:21] "GET /api/debts?display_currency=EUR HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:51:17] "GET /api/debts?display_currency=RON HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:51:26] "GET /api/debts/1?display_currency=RON HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:51:53] "GET /api/debts?display_currency=RON HTTP/1.1" 200 -
+[2026-06-20 13:53:18,672] ERROR in app: Exception on /api/upload [POST]
+Traceback (most recent call last):
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\lecam\Documents\kimi\workspace\debt-tracker\app.py", line 235, in upload_statement
+    debt_id = Debt.create(**result)
+TypeError: Debt.create() got an unexpected keyword argument 'parsed_text_preview'
+127.0.0.1 - - [20/Jun/2026 13:53:18] "POST /api/upload HTTP/1.1" 500 -
+[2026-06-20 13:53:35,307] ERROR in app: Exception on /api/upload [POST]
+Traceback (most recent call last):
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\lecam\Documents\kimi\workspace\debt-tracker\app.py", line 235, in upload_statement
+    debt_id = Debt.create(**result)
+TypeError: Debt.create() got an unexpected keyword argument 'parsed_text_preview'
+127.0.0.1 - - [20/Jun/2026 13:53:35] "POST /api/upload HTTP/1.1" 500 -
+127.0.0.1 - - [20/Jun/2026 13:54:46] "POST /api/sample-data HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:54:46] "GET /api/debts?display_currency=RON HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:54:55] "GET /api/debts/3?display_currency=RON HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:55:02] "GET /api/debts/3?display_currency=EUR HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:55:02] "GET /api/debts?display_currency=EUR HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 13:55:05] "GET /api/debts?display_currency=EUR HTTP/1.1" 200 -
+[2026-06-20 14:07:49,618] ERROR in app: Exception on /api/upload [POST]
+Traceback (most recent call last):
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\lecam\Documents\kimi\workspace\debt-tracker\app.py", line 235, in upload_statement
+    debt_id = Debt.create(**result)
+TypeError: Debt.create() got an unexpected keyword argument 'parsed_text_preview'
+127.0.0.1 - - [20/Jun/2026 14:07:49] "POST /api/upload HTTP/1.1" 500 -
+[2026-06-20 14:08:15,248] ERROR in app: Exception on /api/upload [POST]
+Traceback (most recent call last):
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\lecam\Documents\kimi\workspace\debt-tracker\app.py", line 235, in upload_statement
+    debt_id = Debt.create(**result)
+TypeError: Debt.create() got an unexpected keyword argument 'parsed_text_preview'
+127.0.0.1 - - [20/Jun/2026 14:08:15] "POST /api/upload HTTP/1.1" 500 -
+127.0.0.1 - - [20/Jun/2026 14:17:29] "GET /api/summary HTTP/1.1" 200 -
+[2026-06-20 14:18:35,125] ERROR in app: Exception on /api/upload [POST]
+Traceback (most recent call last):
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\lecam\Documents\kimi\workspace\debt-tracker\app.py", line 235, in upload_statement
+    debt_id = Debt.create(**result)
+TypeError: Debt.create() got an unexpected keyword argument 'parsed_text_preview'
+127.0.0.1 - - [20/Jun/2026 14:18:35] "POST /api/upload HTTP/1.1" 500 -
+127.0.0.1 - - [20/Jun/2026 14:19:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 14:19:43] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [20/Jun/2026 14:19:43] "GET /static/js/app.js HTTP/1.1" 304 -
+127.0.0.1 - - [20/Jun/2026 14:19:43] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 14:19:43] "GET /static/css/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [20/Jun/2026 14:19:43] "GET /static/js/app.js HTTP/1.1" 304 -
+127.0.0.1 - - [20/Jun/2026 14:19:43] "GET /api/debts?display_currency=EUR HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 14:19:47] "GET /api/debts/2?display_currency=EUR HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 14:19:51] "DELETE /api/debts/2 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 14:19:51] "GET /api/debts?display_currency=EUR HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 14:19:53] "GET /api/debts/1?display_currency=EUR HTTP/1.1" 200 -
+127.0.0.1 - - [20/Jun/2026 14:20:13] "GET /api/debts?display_currency=EUR HTTP/1.1" 200 -
+[2026-06-20 14:20:20,994] ERROR in app: Exception on /api/upload [POST]
+Traceback (most recent call last):
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\lecam\Documents\kimi\workspace\debt-tracker\app.py", line 235, in upload_statement
+    debt_id = Debt.create(**result)
+TypeError: Debt.create() got an unexpected keyword argument 'parsed_text_preview'
+127.0.0.1 - - [20/Jun/2026 14:20:20] "POST /api/upload HTTP/1.1" 500 -
+127.0.0.1 - - [20/Jun/2026 14:24:52] "GET /api/summary HTTP/1.1" 200 -
+[2026-06-20 14:26:34,427] ERROR in app: Exception on /api/upload [POST]
+Traceback (most recent call last):
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\lecam\Documents\kimi\workspace\debt-tracker\app.py", line 235, in upload_statement
+    debt_fields = {
+              ^^^^^
+TypeError: Debt.create() got an unexpected keyword argument 'parsed_text_preview'
+127.0.0.1 - - [20/Jun/2026 14:26:34] "POST /api/upload HTTP/1.1" 500 -
+127.0.0.1 - - [20/Jun/2026 14:28:54] "GET /api/summary HTTP/1.1" 200 -
+[2026-06-20 14:30:26,983] ERROR in app: Exception on /api/upload [POST]
+Traceback (most recent call last):
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 917, in full_dispatch_request
+    rv = self.dispatch_request()
+  File "C:\Users\lecam\AppData\Roaming\Python\Python314\site-packages\flask\app.py", line 902, in dispatch_request
+    return self.ensure_sync(self.view_functions[rule.endpoint])(**view_args)  # type: ignore[no-any-return]
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\lecam\Documents\kimi\workspace\debt-tracker\app.py", line 235, in upload_statement
+    # Auto-create debt from parsed data - only pass allowed fields
+TypeError: Debt.create() got an unexpected keyword argument 'parsed_text_preview'
+127.0.0.1 - - [20/Jun/2026 14:30:26] "POST /api/upload HTTP/1.1" 500 -
